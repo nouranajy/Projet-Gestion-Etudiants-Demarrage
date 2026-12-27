@@ -76,4 +76,4 @@ Projet_Gestion_Etudiants_Demarrage/
 ├── application.py         # Orchestration script (scenario)
 ├── TP08_NOURA_NAJY.ipynb  # Exercises 39 to 48, executed
 ├── README.md              # This file
-└── README.txt             # Plain-text version (submission)
+└── README.txt             # Plain-text version
